@@ -8,6 +8,9 @@ This set of analyses are a family of methods to analyze ecosystem structure and 
 # References
 Borrett, S.R. and M. Lau. 2014. [enaR: An R package for Ecological Network Analysis](http://onlinelibrary.wiley.com/doi/10.1111/2041-210X.12282/abstract). Methods in Ecology and Evolution 5: 1206-1213. DOI: 10.1111/2041-210X.12282.
 
-Borrett, S.R., J. Moody, A. Edelmann. 2014. The rise of Network Ecology: Maps of the topic diversity and scientific collaboration. Ecological Modelling 293: 111–127. [doi: 10.1016/j.ecolmodel.2014.02.019](http://dx.doi.org/10.1016/j.ecolmodel.2014.02.019). Preprint: arXiv:1311.1785 [q-bio.QM]
+Borrett, S.R., J. Moody, A. Edelmann. 2014. [The rise of Network Ecology: Maps of the topic diversity and scientific collaboration](http://dx.doi.org/10.1016/j.ecolmodel.2014.02.019). Ecological Modelling 293: 111–127. doi: 10.1016/j.ecolmodel.2014.02.019. Preprint: arXiv:1311.1785 [q-bio.QM]
 
-Fath, B.D. and S.R. Borrett. 2006. A MATLAB® function for network environ analysis. Environmental Modelling & Software 21:375-405. [doi:10.1016/j.envsoft.2004.11.007](http://dx.doi.org/10.1016/j.envsoft.2004.11.007)
+Fath, B.D. and S.R. Borrett. 2006. [A MATLAB® function for network environ analysis](http://dx.doi.org/10.1016/j.envsoft.2004.11.007). Environmental Modelling & Software 21:375-405. doi:10.1016/j.envsoft.2004.11.007.
+
+M.K. Lau, S.R. Borrett, D.E. Hines and P. Singh (2017). enaR: Tools for Ecological Network Analysis. R package version 2.10.0. [https://github.com/SEELab/enaR](https://github.com/SEELab/enaR)
+
