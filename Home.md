@@ -6,5 +6,6 @@ This set of analyses are a family of methods to analyze ecosystem structure and 
 
 
 # References
-Borrett, S.R., J. Moody, A. Edelmann. 2014. The rise of Network Ecology: Maps of the topic diversity and scientific collaboration. Ecological Modelling 293: 111–127. [doi: 10.1016/j.ecolmodel.2014.02.019][http://dx.doi.org/10.1016/j.ecolmodel.2014.02.019]. Preprint: arXiv:1311.1785 [q-bio.QM]
+Borrett, S.R., J. Moody, A. Edelmann. 2014. The rise of Network Ecology: Maps of the topic diversity and scientific collaboration. Ecological Modelling 293: 111–127. [doi: 10.1016/j.ecolmodel.2014.02.019](http://dx.doi.org/10.1016/j.ecolmodel.2014.02.019). Preprint: arXiv:1311.1785 [q-bio.QM]
 
+Fath, B.D. and S.R. Borrett. 2006. A MATLAB® function for network environ analysis. Environmental Modelling & Software 21:375-405. [doi:10.1016/j.envsoft.2004.11.007](http://dx.doi.org/10.1016/j.envsoft.2004.11.007)
